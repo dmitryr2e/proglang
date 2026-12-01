@@ -30,7 +30,7 @@ int main(){
     std::vector <int> v = {10, 20, 30};
     const std::vector <int> c_v = {10, 20, 30};
 
-    std::cout<< "Original V[0] in main: " << v[0];
+    std::cout << "Original &v[0]: " << &v[0] << ", &c_v[0]: " << &c_v[0] << "\n";
 
     dosome_1(v);
     dosome_2(v);
