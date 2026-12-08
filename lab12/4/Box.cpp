@@ -1,5 +1,7 @@
+#include <iostream>
 #include "Box.h"
-Box::cnt = 0;
+
+int Box::cnt = 0;
 
 Box::Box(double l, double w, double h) : lenght(l), width(w), height(h) {cnt++;}
 
@@ -15,5 +17,5 @@ void Box::printAdds(){
     std::cout << "  lenght: " << &lenght << std::endl;
     std::cout << "  width : " << &width << std::endl;
     std::cout << "  height: " << &height << std::endl;
-    std::cout << "  count (static): " << &count << std::endl;
+    std::cout << "  cnt (static): " << &cnt << std::endl;
 }
